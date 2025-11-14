@@ -1,0 +1,8 @@
+Test 1 (Short): Text = ABABDABACDABABCABAB, Pattern = ABAB
+Found at indices: [0, 10, 15]
+
+Test 2 (Medium): Text = The quick brown fox jumps over the lazy dog. The quick brown fox., Pattern = quick brown fox
+Found at indices: [4, 49]
+
+Test 3 (Long): Text = Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum., Pattern = dolor
+Found at indices: [12, 103, 248, 302]
